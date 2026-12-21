@@ -41,7 +41,8 @@ const About = () => (
             <ProjectLabel>Current client project</ProjectLabel>
             <h4>BMW Financial Services Portugal</h4>
             <ProjectMeta>Full-stack product development</ProjectMeta>
-            <p>Working through AdvanceWorks on the evolution of financial-services platforms used across three distinct operational experiences: customer-facing journeys, tools for BMW operators and internal back-office systems.</p>
+            <p>Working through AdvanceWorks on the evolution of a financial-services platform used by thousands of people in Portugal. It spans three distinct experiences: customer-facing journeys, tools for BMW operators and internal back-office systems.</p>
+            <p>The part I’m most proud of is the change of stack. I moved from React-focused work to Angular and C#, taking on the learning curve of a new codebase and business domain while contributing across the full stack.</p>
             <ul>
               <li>Implementing new end-to-end features with Angular and C#.</li>
               <li>Improving and modernizing legacy code while preserving business-critical behaviour.</li>

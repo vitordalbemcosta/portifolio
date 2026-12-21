@@ -17,7 +17,6 @@ const personalProjectsData = [
     id: 2,
     title: "Ironkicks",
     image: IronKicksImages,
-    link: "https://ironkicks.herokuapp.com/",
     repository: "https://github.com/vitordalbemcosta/project2_ironkicks",
     details:
       "A pair-programming project exploring full CRUD flows. Users can create an account, browse sneakers from an external API and manage a personal favourites collection.",

@@ -10,7 +10,6 @@ const professionalProjectsData = [
     id: 1,
     title: "Hospital Moinhos de Vento - SISP",
     image: hmvImage,
-    link: "https://sispappdev.codefi.com.br/auth/login",
     repository: "https://github.com/AgroBICodefi",
     details:
       "A platform supporting cross-departmental requests for medical supplies, goods, services and investments at a hospital in Porto Alegre, Brazil. I developed Angular frontend modules and the supporting CRUD functionality with C# .NET Core and Entity Framework Core.",
@@ -32,7 +31,6 @@ const professionalProjectsData = [
     id: 3,
     title: "Safebrok Europe",
     image: safebrokEuropeImage,
-    link: "https://www.safebrokeurope.com",
     repository: "https://github.com/TeaPayment",
     details:
       "A multilingual peer-to-peer investment experience with a Contentful-powered editorial section. I helped define the Gatsby architecture, integrations and reusable frontend patterns.",
