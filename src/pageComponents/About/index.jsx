@@ -3,8 +3,8 @@ import styled from 'styled-components'
 import Box from '../../components/Box'
 
 const skills = {
-  'Frontend development': ['JavaScript', 'TypeScript', 'React.js', 'Next.js', 'Gatsby', 'Angular', 'HTML', 'CSS / SCSS', 'Tailwind CSS', 'styled-components'],
-  'UI, forms & CMS': ['React Hook Form', 'Payload CMS', 'Contentful', 'AGORA Design System', 'Accessible UI', 'Responsive design'],
+  'Frontend development': ['JavaScript', 'TypeScript', 'React.js', 'Next.js', 'Astro', 'Gatsby', 'Angular', 'HTML', 'CSS / SCSS', 'Tailwind CSS', 'styled-components'],
+  'UI, forms & CMS': ['React Hook Form', 'Payload CMS', 'Sanity', 'Contentful', 'AGORA Design System', 'Accessible UI', 'Responsive design'],
   'Backend & data': ['C# / .NET', 'Node.js', 'Express.js', 'SQL', 'SQL Server', 'PostgreSQL', 'MongoDB', 'REST APIs / Web Services', 'GraphQL', 'Swagger / OpenAPI', 'Postman'],
   'DevOps & quality': ['Docker', 'Git', 'GitLab', 'CI/CD', 'AWS', 'SonarQube', 'Jest', 'React Testing Library'],
   'Product collaboration': ['OpenProject', 'Miro', 'Figma', 'Jira', 'Kanban'],
